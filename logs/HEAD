@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 122662624123a365a87fc4607b716355ba0a09dc Gabriel de jesus santos <gabrielfolks.x@gmail.com> 1777398776 -0300	commit (initial): Initial commit
+122662624123a365a87fc4607b716355ba0a09dc 64af9244fade0695a29e5583ea6bc4477aa06ebf Gabriel de jesus santos <gabrielfolks.x@gmail.com> 1777398822 -0300	commit: Add environment file
+64af9244fade0695a29e5583ea6bc4477aa06ebf 2667edecda98bb494ce9e9c0592a2fbb737eaca0 Gabriel de jesus santos <gabrielfolks.x@gmail.com> 1777399317 -0300	commit: Add image 1
+2667edecda98bb494ce9e9c0592a2fbb737eaca0 04354c0bbbe02d7c41ac61074bcf641d36f52643 Gabriel de jesus santos <gabrielfolks.x@gmail.com> 1777399324 -0300	pull --rebase origin main (start): checkout 04354c0bbbe02d7c41ac61074bcf641d36f52643
+04354c0bbbe02d7c41ac61074bcf641d36f52643 d4d1589c664157308da85744881fefe9dacd4371 Gabriel de jesus santos <gabrielfolks.x@gmail.com> 1777399324 -0300	pull --rebase origin main (pick): Add image 1
+d4d1589c664157308da85744881fefe9dacd4371 d4d1589c664157308da85744881fefe9dacd4371 Gabriel de jesus santos <gabrielfolks.x@gmail.com> 1777399324 -0300	pull --rebase origin main (finish): returning to refs/heads/main
